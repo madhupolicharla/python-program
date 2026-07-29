@@ -37,3 +37,5 @@ print(d)
 a=['p','y','t','h','o','n']
 n=reduce(lambda x,y:x+y,a)
 print(n)
+
+
